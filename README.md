@@ -39,7 +39,7 @@ src/
 ## Deployment (Vercel)
 1. Create a new project on Vercel.
 2. Connect this GitHub repository.
-3. Add environment variable `VITE_API_URL` pointing to your deployed backend.
+3. Add environment variable `VITE_API_URL` pointing to your deployed backend (e.g., `https://hotel-erp-backend.onrender.com/api`).
 4. Vercel will automatically detect Vite and deploy.
 
 ## Features
